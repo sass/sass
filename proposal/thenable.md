@@ -1,4 +1,4 @@
-# Meta Escape: Draft 1.0
+# Thenable: Draft 1.0
 
 *([Issue](https://github.com/sass/sass/issues/4295))*
 
