@@ -49,8 +49,8 @@ checks for thenables instead.
 This could technically be a breaking change. For example, it's possible that
 code exists which returns an `ImporterResult` from `Importer.load()` which also
 has a `then` method defined on it. However, this is vanishingly unlikely; what's
-omre, JavaScript already treats thenables like promises in language features
-like `await`, so nay use of such objects would already be extremely error-prone.
+more, JavaScript already treats thenables like promises in language features
+like `await`, so any use of such objects would already be extremely error-prone.
 As such, we won't treat this as a breaking change but rather as a bug-fix for
 alignment with JavaScript semantics.
 
