@@ -15,7 +15,7 @@ const files = glob.sync(args.length === 0 ? '**/*.d.ts.md' : args, {
   ignore: ['node_modules/**/*.d.ts.md'],
 });
 
-(async () => {
+void (async () => {
   for (const file of files) {
     if (!file.endsWith('.md')) {
       console.error(
@@ -39,7 +39,7 @@ const files = glob.sync(args.length === 0 ? '**/*.d.ts.md' : args, {
     const hash = crypto.createHash('sha256').update(source).digest('hex');
     const codeBlocks: string[] = [`// <[tangle hash]> ${hash}`];
 
-    marked.parse(source, {
+    await marked.parse(source, {
       walkTokens: token => {
         if (token.type === 'code' && token.lang === outputType) {
           codeBlocks.push(token.text);

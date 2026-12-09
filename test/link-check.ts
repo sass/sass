@@ -133,7 +133,7 @@ function runLinkCheck(
   });
 }
 
-(async () => {
+void (async () => {
   for (const file of files) {
     console.log(colors.grey('Checking links in ' + file));
     try {
