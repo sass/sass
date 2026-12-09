@@ -341,7 +341,7 @@ export class SassColor extends Value {
     red: number,
     green: number,
     blue: number,
-    alpha?: number
+    alpha?: number,
   ): SassColor;
 
   /**
@@ -371,7 +371,7 @@ export class SassColor extends Value {
     hue: number,
     saturation: number,
     lightness: number,
-    alpha?: number
+    alpha?: number,
   ): SassColor;
 
   /**
@@ -401,7 +401,7 @@ export class SassColor extends Value {
     hue: number,
     whiteness: number,
     blackness: number,
-    alpha?: number
+    alpha?: number,
   ): SassColor;
 
   /** `internal`'s red channel. */
@@ -566,7 +566,7 @@ export class SassFunction extends Value {
      * `mix($color1, $color2, $weight: 50%)`.
      */
     signature: string,
-    callback: CustomFunctionCallback<'sync'>
+    callback: CustomFunctionCallback<'sync'>,
   );
 }
 
@@ -597,7 +597,7 @@ export class SassList extends Value {
       separator?: ListSeparator;
       /** @default false */
       brackets?: boolean;
-    }
+    },
   );
 
   /**
@@ -635,7 +635,7 @@ export class ArgumentList extends SassList {
     contents: Value[] | List<Value>,
     keywords: Record<string, Value> | OrderedMap<string, Value>,
     /** @default ',' */
-    separator?: ListSeparator
+    separator?: ListSeparator,
   );
 
   /** `internal`'s keywords. */
@@ -706,7 +706,7 @@ export class SassNumber extends Value {
     options?: {
       numeratorUnits?: string[] | List<string>;
       denominatorUnits?: string[] | List<string>;
-    }
+    },
   ): SassNumber;
 
   /** `internal`'s value. */
@@ -817,7 +817,7 @@ export class SassNumber extends Value {
   convert(
     newNumerators: string[] | List<string>,
     newDenominators: string[] | List<string>,
-    name?: string
+    name?: string,
   ): SassNumber;
 
   /**
@@ -833,7 +833,7 @@ export class SassNumber extends Value {
   convertToMatch(
     other: SassNumber,
     name?: string,
-    otherName?: string
+    otherName?: string,
   ): SassNumber;
 
   /**
@@ -845,7 +845,7 @@ export class SassNumber extends Value {
   convertValue(
     newNumerators: string[] | List<string>,
     newDenominators: string[] | List<string>,
-    name?: string
+    name?: string,
   ): number;
 
   /**
@@ -856,7 +856,7 @@ export class SassNumber extends Value {
   convertValueToMatch(
     other: SassNumber,
     name?: string,
-    otherName?: string
+    otherName?: string,
   ): number;
 
   /**
@@ -885,7 +885,7 @@ export class SassNumber extends Value {
   coerce(
     newNumerators: string[] | List<string>,
     newDenominators: string[] | List<string>,
-    name?: string
+    name?: string,
   ): SassNumber;
 
   /**
@@ -901,7 +901,7 @@ export class SassNumber extends Value {
   coerceToMatch(
     other: SassNumber,
     name?: string,
-    otherName?: string
+    otherName?: string,
   ): SassNumber;
 
   /**
@@ -912,7 +912,7 @@ export class SassNumber extends Value {
   coerceValue(
     newNumerators: string[] | List<string>,
     newDenominators: string[] | List<string>,
-    name?: string
+    name?: string,
   ): number;
 
   /**
@@ -923,7 +923,7 @@ export class SassNumber extends Value {
   coerceValueToMatch(
     other: SassNumber,
     name?: string,
-    otherName?: string
+    otherName?: string,
   ): number;
 }
 
@@ -945,7 +945,7 @@ export class SassString extends Value {
     options?: {
       /** @default true */
       quotes: boolean;
-    }
+    },
   );
 
   /**

@@ -140,5 +140,5 @@ export function renderSync(options: LegacyOptions<'sync'>): LegacyResult;
  */
 export function render(
   options: LegacyOptions<'async'>,
-  callback: (exception?: LegacyException, result?: LegacyResult) => void
+  callback: (exception?: LegacyException, result?: LegacyResult) => void,
 ): void;

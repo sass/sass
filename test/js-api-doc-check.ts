@@ -27,7 +27,7 @@ for (const specPath of glob.sync('spec/js-api/**/*.d.ts')) {
 
   if (!fs.existsSync(docPath)) {
     process.stderr.write(
-      colors.red(`${specPath} exists but ${docPath} does not.\n`)
+      colors.red(`${specPath} exists but ${docPath} does not.\n`),
     );
     process.exitCode = 1;
     continue;
@@ -45,7 +45,7 @@ for (const specPath of glob.sync('spec/js-api/**/*.d.ts')) {
     specPath,
     docPath,
     specFile,
-    docFile
+    docFile,
   );
   for (const line of diffResult.split('\n')) {
     if (line.startsWith('-')) {

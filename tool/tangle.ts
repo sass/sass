@@ -20,7 +20,7 @@ const files = glob.sync(args.length === 0 ? '**/*.d.ts.md' : args, {
     if (!file.endsWith('.md')) {
       console.error(
         `${colors.red(colors.bold('Error:'))} Can't tangle non-.md file ` +
-          `"${file}".`
+          `"${file}".`,
       );
       process.exitCode = 1;
       continue;
@@ -31,7 +31,7 @@ const files = glob.sync(args.length === 0 ? '**/*.d.ts.md' : args, {
     if (outputType === '') {
       console.error(
         `${colors.yellow(colors.bold('Warning:'))} File "${file}" has no ` +
-          "additional extension, so there's nothing to tangle it to."
+          "additional extension, so there's nothing to tangle it to.",
       );
     }
 
@@ -52,10 +52,10 @@ const files = glob.sync(args.length === 0 ? '**/*.d.ts.md' : args, {
     const config = (await prettier.resolveConfig(outputFile)) ?? {};
     fs.writeFileSync(
       outputFile,
-      prettier.format(codeBlocks.join('\n'), {
+      await prettier.format(codeBlocks.join('\n'), {
         filepath: outputFile,
         ...config,
-      })
+      }),
     );
     console.log(colors.grey(`Tangled ${file} to ${outputFile}`));
   }

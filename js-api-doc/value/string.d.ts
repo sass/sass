@@ -20,7 +20,7 @@ export class SassString extends Value {
     text: string,
     options?: {
       quotes?: boolean;
-    }
+    },
   );
 
   /**

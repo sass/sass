@@ -303,7 +303,7 @@ export type DeprecationStatus = 'active' | 'user' | 'future' | 'obsolete';
  */
 export interface Deprecation<
   id extends keyof Deprecations = keyof Deprecations,
-  status extends DeprecationStatus = DeprecationStatus
+  status extends DeprecationStatus = DeprecationStatus,
 > {
   /** The unique ID of this deprecation. */
   id: id;

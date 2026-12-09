@@ -21,14 +21,14 @@ toc.files.forEach(file => {
     currentToc,
     generatedToc,
     'actual',
-    'expected'
+    'expected',
   );
   console.error(colors.red('--- actual'));
   console.error(colors.green('+++ expected'));
   for (const hunk of patch.hunks) {
     console.error(
       `@@ -${hunk.oldStart},-${hunk.oldLines} ` +
-        `+${hunk.newStart},${hunk.newLines} @@`
+        `+${hunk.newStart},${hunk.newLines} @@`,
     );
     for (const line of hunk.lines) {
       if (line.startsWith('+')) {
@@ -49,6 +49,6 @@ if (process.exitCode === 1) {
   console.error(
     'To fix tables of contents, run ' +
       colors.blue('`npx ts-node tool/update-toc.ts`') +
-      '.'
+      '.',
   );
 }

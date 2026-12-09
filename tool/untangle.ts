@@ -19,7 +19,7 @@ for (const file of files) {
   if (!file.endsWith('.md')) {
     console.error(
       `${colors.red(colors.bold('Error:'))} Can't untangle non-.md file ` +
-        `"${file}".`
+        `"${file}".`,
     );
     process.exitCode = 1;
     continue;
@@ -30,7 +30,7 @@ for (const file of files) {
   if (tangledType === '') {
     console.error(
       `${colors.yellow(colors.bold('Warning:'))} File "${file}" has no ` +
-        "additional extension, so there's nothing to untangle it from."
+        "additional extension, so there's nothing to untangle it from.",
     );
     continue;
   }
@@ -38,7 +38,7 @@ for (const file of files) {
   if (!fs.existsSync(tangledFile)) {
     console.error(
       `${colors.red(colors.bold('Error:'))} Can't untangle "${file}" ` +
-        `because "${tangledFile}" doesn't exist.`
+        `because "${tangledFile}" doesn't exist.`,
     );
     process.exitCode = 1;
     continue;
@@ -52,7 +52,7 @@ for (const file of files) {
   if (!match) {
     console.error(
       `${colors.red(colors.bold('Error:'))} "${tangledFile}" is missing ` +
-        'the initial hash.'
+        'the initial hash.',
     );
     process.exitCode = 1;
     continue;
@@ -66,7 +66,7 @@ for (const file of files) {
   if (hash !== expectedHash) {
     console.error(
       `${colors.red(colors.bold('Error:'))} "${file}" was modified after ` +
-        `"${tangledFile}" was tangled.`
+        `"${tangledFile}" was tangled.`,
     );
     process.exitCode = 1;
     continue;
@@ -81,7 +81,7 @@ for (const file of files) {
         if (codeBlock === undefined) {
           console.error(
             `${colors.red(colors.bold('Error:'))} "${tangledFile}" has fewer ` +
-              `code blocks than "${file}".`
+              `code blocks than "${file}".`,
           );
           process.exitCode = 1;
           failed = true;
@@ -91,7 +91,7 @@ for (const file of files) {
         source = source.replace(
           token.raw,
           // Add a leading newline to satisfy dedent().
-          `\`\`\`${token.lang}\n${dedent('\n' + codeBlock)}\n\`\`\``
+          `\`\`\`${token.lang}\n${dedent('\n' + codeBlock)}\n\`\`\``,
         );
       }
     },

@@ -194,7 +194,7 @@ type StringOptions<sync extends 'sync' | 'async'> = Options<sync> & {
 interface SyncFileImporter {
   findFileUrl(
     url: string,
-    options: {fromImport: boolean}
+    options: {fromImport: boolean},
   ): FileImporterResult | null;
 
   canonicalize?: never;
@@ -209,7 +209,7 @@ interface SyncFileImporter {
 interface AsyncFileImporter {
   findFileUrl(
     url: string,
-    options: {fromImport: boolean}
+    options: {fromImport: boolean},
   ): Promise<FileImporterResult | null> | FileImporterResult | null;
 
   canonicalize?: never;
@@ -281,11 +281,11 @@ interface SyncImporter {
 interface AsyncImporter {
   canonicalize(
     url: string,
-    options: {fromImport: boolean}
+    options: {fromImport: boolean},
   ): Promise<URL | null> | URL | null;
 
   load(
-    canonicalUrl: URL
+    canonicalUrl: URL,
   ): Promise<ImporterResult | null> | ImporterResult | null;
 
   findFileUrl?: never;
@@ -329,8 +329,7 @@ export type Importer<sync extends 'sync' | 'async'> = sync extends 'async'
  * > represents an importer.
  */
 type _Importer<sync extends 'sync' | 'async'> =
-  | Importer<sync>
-  | FileImporter<sync>;
+  Importer<sync> | FileImporter<sync>;
 
 /**
  * ### `compile()`

@@ -36,7 +36,7 @@ export class SassNumber extends Value {
       | {
           numeratorUnits?: string[] | List<string>;
           denominatorUnits?: string[] | List<string>;
-        }
+        },
   );
 
   /** This number's numeric value. */
@@ -133,7 +133,7 @@ export class SassNumber extends Value {
   convert(
     newNumerators: string[] | List<string>,
     newDenominators: string[] | List<string>,
-    name?: string
+    name?: string,
   ): SassNumber;
 
   /**
@@ -151,7 +151,7 @@ export class SassNumber extends Value {
   convertToMatch(
     other: SassNumber,
     name?: string,
-    otherName?: string
+    otherName?: string,
   ): SassNumber;
 
   /**
@@ -176,7 +176,7 @@ export class SassNumber extends Value {
   convertValue(
     newNumerators: string[] | List<string>,
     newDenominators: string[] | List<string>,
-    name?: string
+    name?: string,
   ): number;
 
   /**
@@ -194,7 +194,7 @@ export class SassNumber extends Value {
   convertValueToMatch(
     other: SassNumber,
     name?: string,
-    otherName?: string
+    otherName?: string,
   ): number;
 
   /**
@@ -223,7 +223,7 @@ export class SassNumber extends Value {
   coerce(
     newNumerators: string[] | List<string>,
     newDenominators: string[] | List<string>,
-    name?: string
+    name?: string,
   ): SassNumber;
 
   /**
@@ -247,7 +247,7 @@ export class SassNumber extends Value {
   coerceToMatch(
     other: SassNumber,
     name?: string,
-    otherName?: string
+    otherName?: string,
   ): SassNumber;
 
   /**
@@ -276,7 +276,7 @@ export class SassNumber extends Value {
   coerceValue(
     newNumerators: string[] | List<string>,
     newDenominators: string[] | List<string>,
-    name?: string
+    name?: string,
   ): number;
 
   /**
@@ -300,6 +300,6 @@ export class SassNumber extends Value {
   coerceValueToMatch(
     other: SassNumber,
     name?: string,
-    otherName?: string
+    otherName?: string,
   ): number;
 }

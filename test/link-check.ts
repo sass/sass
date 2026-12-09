@@ -39,7 +39,7 @@ function flagDeadLink(link: string): void {
 
 function verifyLinkCheckResults(
   file: string,
-  results: linkCheck.Result[]
+  results: linkCheck.Result[],
 ): void {
   for (const result of results) {
     const url = new URL(result.link, pathToFileURL(file));
@@ -56,7 +56,7 @@ function verifyLinkCheckResults(
         pathIsWithin(file, 'spec')
       ) {
         console.error(
-          `${colors.yellow(colors.bold('Unnecessary ../spec:'))} ${result.link}`
+          `${colors.yellow(colors.bold('Unnecessary ../spec:'))} ${result.link}`,
         );
         process.exitCode = 1;
       }
@@ -68,7 +68,7 @@ function verifyLinkCheckResults(
       case 'dead':
         if (result.statusCode === 500) {
           console.error(
-            colors.yellow(`Server error on target: ${result.link}`)
+            colors.yellow(`Server error on target: ${result.link}`),
           );
         } else {
           flagDeadLink(result.link);
@@ -80,7 +80,7 @@ function verifyLinkCheckResults(
           `${colors.red(colors.bold('Error:'))} ${result.link}` +
             (result.err
               ? '\n' + indentString(result.err.toString(), 1, {indent: '| '})
-              : '')
+              : ''),
         );
         process.exitCode = 1;
     }
@@ -89,7 +89,7 @@ function verifyLinkCheckResults(
 
 function runLinkCheck(
   file: string,
-  {rateLimit}: {rateLimit?: number}
+  {rateLimit}: {rateLimit?: number},
 ): Promise<void> {
   return new Promise((resolve, reject) => {
     setTimeout(() => {
@@ -127,7 +127,7 @@ function runLinkCheck(
           } catch (error) {
             reject(error);
           }
-        }
+        },
       );
     }, rateLimit);
   });

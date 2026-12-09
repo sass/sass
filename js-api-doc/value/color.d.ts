@@ -75,10 +75,7 @@ export type RectangularColorSpace = Exclude<KnownColorSpace, PolarColorSpace>;
  * colors.
  */
 export type HueInterpolationMethod =
-  | 'decreasing'
-  | 'increasing'
-  | 'longer'
-  | 'shorter';
+  'decreasing' | 'increasing' | 'longer' | 'shorter';
 
 /**
  * Methods by which colors in bounded spaces can be mapped to within their
@@ -362,27 +359,27 @@ export class SassColor extends Value {
   isChannelPowerless(channel: ChannelName): boolean;
   isChannelPowerless(
     channel: ChannelNameHsl,
-    options?: {space: ColorSpaceHsl}
+    options?: {space: ColorSpaceHsl},
   ): boolean;
   isChannelPowerless(
     channel: ChannelNameHwb,
-    options?: {space: ColorSpaceHwb}
+    options?: {space: ColorSpaceHwb},
   ): boolean;
   isChannelPowerless(
     channel: ChannelNameLab,
-    options?: {space: ColorSpaceLab}
+    options?: {space: ColorSpaceLab},
   ): boolean;
   isChannelPowerless(
     channel: ChannelNameLch,
-    options?: {space: ColorSpaceLch}
+    options?: {space: ColorSpaceLch},
   ): boolean;
   isChannelPowerless(
     channel: ChannelNameRgb,
-    options?: {space: ColorSpaceRgb}
+    options?: {space: ColorSpaceRgb},
   ): boolean;
   isChannelPowerless(
     channel: ChannelNameXyz,
-    options?: {space: ColorSpaceXyz}
+    options?: {space: ColorSpaceXyz},
   ): boolean;
 
   /**
@@ -404,7 +401,7 @@ export class SassColor extends Value {
     options?: {
       weight?: number;
       method?: HueInterpolationMethod;
-    }
+    },
   ): SassColor;
 
   /**
@@ -421,7 +418,7 @@ export class SassColor extends Value {
       [key in ChannelNameHsl]?: number | null;
     } & {
       space?: ColorSpaceHsl;
-    }
+    },
   ): SassColor;
 
   /**
@@ -438,7 +435,7 @@ export class SassColor extends Value {
       [key in ChannelNameHwb]?: number | null;
     } & {
       space?: ColorSpaceHwb;
-    }
+    },
   ): SassColor;
 
   /**
@@ -455,7 +452,7 @@ export class SassColor extends Value {
       [key in ChannelNameLab]?: number | null;
     } & {
       space?: ColorSpaceLab;
-    }
+    },
   ): SassColor;
 
   /**
@@ -472,7 +469,7 @@ export class SassColor extends Value {
       [key in ChannelNameLch]?: number | null;
     } & {
       space?: ColorSpaceLch;
-    }
+    },
   ): SassColor;
 
   /**
@@ -489,7 +486,7 @@ export class SassColor extends Value {
       [key in ChannelNameRgb]?: number | null;
     } & {
       space?: ColorSpaceRgb;
-    }
+    },
   ): SassColor;
 
   /**
@@ -506,7 +503,7 @@ export class SassColor extends Value {
       [key in ChannelNameXyz]?: number | null;
     } & {
       space?: ColorSpaceXyz;
-    }
+    },
   ): SassColor;
 
   /**

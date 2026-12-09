@@ -73,7 +73,7 @@ export interface CanonicalizeContext {
  * @category Importer
  */
 export interface FileImporter<
-  sync extends 'sync' | 'async' = 'sync' | 'async'
+  sync extends 'sync' | 'async' = 'sync' | 'async',
 > {
   /**
    * A callback that's called to partially resolve a load (such as
@@ -111,7 +111,7 @@ export interface FileImporter<
    */
   findFileUrl(
     url: string,
-    context: CanonicalizeContext
+    context: CanonicalizeContext,
   ): PromiseOr<URL | null, sync>;
 
   /** @hidden */
@@ -268,7 +268,7 @@ export interface Importer<sync extends 'sync' | 'async' = 'sync' | 'async'> {
    */
   canonicalize(
     url: string,
-    context: CanonicalizeContext
+    context: CanonicalizeContext,
   ): PromiseOr<URL | null, sync>;
 
   /**

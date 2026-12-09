@@ -75,7 +75,7 @@ export type OutputStyle = 'expanded' | 'compressed';
  * @category Custom Function
  */
 export type CustomFunction<sync extends 'sync' | 'async'> = (
-  args: Value[]
+  args: Value[],
 ) => PromiseOr<Value, sync>;
 
 /**
@@ -421,8 +421,9 @@ export interface Options<sync extends 'sync' | 'async'> {
  *
  * @category Options
  */
-export interface StringOptions<sync extends 'sync' | 'async'>
-  extends Options<sync> {
+export interface StringOptions<
+  sync extends 'sync' | 'async',
+> extends Options<sync> {
   /**
    * The {@link Syntax} to use to parse the entrypoint stylesheet.
    *

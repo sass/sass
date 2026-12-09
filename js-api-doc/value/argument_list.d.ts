@@ -32,7 +32,7 @@ export class SassArgumentList extends SassList {
   constructor(
     contents: Value[] | List<Value>,
     keywords: Record<string, Value> | OrderedMap<string, Value>,
-    separator?: ListSeparator
+    separator?: ListSeparator,
   );
 
   /**
