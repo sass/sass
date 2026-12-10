@@ -6,7 +6,7 @@ import * as linkCheck from 'markdown-link-check';
 import markdownToc = require('markdown-toc');
 import * as path from 'path';
 import {fileURLToPath, pathToFileURL, URL} from 'url';
-import * as indentString from 'indent-string';
+import indentString from 'indent-string';
 
 if (process.env.CI) colors.enable();
 
