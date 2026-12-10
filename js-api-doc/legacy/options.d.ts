@@ -577,8 +577,9 @@ export interface LegacySharedOptions<sync extends 'sync' | 'async'> {
  * LegacyAsyncImporter}s and {@link LegacyAsyncFunction}s aren't passed to
  * {@link renderSync}.
  */
-export interface LegacyFileOptions<sync extends 'sync' | 'async'>
-  extends LegacySharedOptions<sync> {
+export interface LegacyFileOptions<
+  sync extends 'sync' | 'async',
+> extends LegacySharedOptions<sync> {
   /**
    * The path to the file for Sass to load and compile. If the file’s extension
    * is `.scss`, it will be parsed as SCSS; if it’s `.sass`, it will be parsed
@@ -627,8 +628,9 @@ export interface LegacyFileOptions<sync extends 'sync' | 'async'>
  * renderSync} APIs. Use {@link StringOptions} with {@link compile}, {@link
  * compileString}, {@link compileAsync}, and {@link compileStringAsync} instead.
  */
-export interface LegacyStringOptions<sync extends 'sync' | 'async'>
-  extends LegacySharedOptions<sync> {
+export interface LegacyStringOptions<
+  sync extends 'sync' | 'async',
+> extends LegacySharedOptions<sync> {
   /**
    * The contents of the stylesheet to compile. Unless {@link file} is passed as
    * well, the stylesheet’s URL is set to `"stdin"`.
@@ -696,5 +698,4 @@ export interface LegacyStringOptions<sync extends 'sync' | 'async'>
  * compileString}, {@link compileAsync}, and {@link compileStringAsync} instead.
  */
 export type LegacyOptions<sync extends 'sync' | 'async'> =
-  | LegacyFileOptions<sync>
-  | LegacyStringOptions<sync>;
+  LegacyFileOptions<sync> | LegacyStringOptions<sync>;

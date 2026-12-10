@@ -5,7 +5,7 @@ const yamlFile = 'spec/deprecations.yaml';
 const specFile = 'spec/js-api/deprecations.d.ts.md';
 const docFile = 'js-api-doc/deprecations.d.ts';
 
-(async () => {
+void (async () => {
   const yamlText = fs.readFileSync(yamlFile, 'utf8');
   const specText = fs.readFileSync(specFile, 'utf8');
   const docText = fs.readFileSync(docFile, 'utf8');

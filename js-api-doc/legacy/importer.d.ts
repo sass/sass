@@ -43,10 +43,7 @@ interface LegacyImporterThis extends LegacyPluginThis {
  * compileString}, {@link compileAsync}, and {@link compileStringAsync} instead.
  */
 export type LegacyImporterResult =
-  | {file: string}
-  | {contents: string}
-  | Error
-  | null;
+  {file: string} | {contents: string} | Error | null;
 
 /**
  * A synchronous callback that implements custom Sass loading logic for
@@ -92,7 +89,7 @@ export type LegacyImporterResult =
 type LegacySyncImporter = (
   this: LegacyImporterThis,
   url: string,
-  prev: string
+  prev: string,
 ) => LegacyImporterResult;
 
 /**
@@ -145,7 +142,7 @@ type LegacyAsyncImporter = (
   this: LegacyImporterThis,
   url: string,
   prev: string,
-  done: (result: LegacyImporterResult) => void
+  done: (result: LegacyImporterResult) => void,
 ) => void;
 
 /**

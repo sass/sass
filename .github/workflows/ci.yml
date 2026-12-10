@@ -1,6 +1,6 @@
 name: CI
 
-env: {NODE_VERSION: 18}
+env: {NODE_VERSION: 26}
 
 permissions: {}
 

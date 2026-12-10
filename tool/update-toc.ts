@@ -18,7 +18,7 @@ toc.files.forEach(file => {
       markdown.substring(0, tocLocation) +
         toc.generate(markdown) +
         '\n\n' +
-        markdown.substring(tocLocation)
+        markdown.substring(tocLocation),
     );
     console.log(`Added TOC to ${file}`);
     return;

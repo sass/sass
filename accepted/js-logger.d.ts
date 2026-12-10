@@ -127,7 +127,7 @@ export interface Logger {
       deprecation: boolean;
       span?: SourceSpan;
       stack?: string;
-    }
+    },
   ): void;
 
   /**

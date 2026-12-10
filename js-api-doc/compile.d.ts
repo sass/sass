@@ -104,7 +104,7 @@ export class AsyncCompiler {
    */
   compileAsync(
     path: string,
-    options?: Options<'async'>
+    options?: Options<'async'>,
   ): Promise<CompileResult>;
 
   /**
@@ -118,7 +118,7 @@ export class AsyncCompiler {
    */
   compileStringAsync(
     source: string,
-    options?: StringOptions<'async'>
+    options?: StringOptions<'async'>,
   ): Promise<CompileResult>;
 
   /**
@@ -193,7 +193,7 @@ export function compile(path: string, options?: Options<'sync'>): CompileResult;
  */
 export function compileAsync(
   path: string,
-  options?: Options<'async'>
+  options?: Options<'async'>,
 ): Promise<CompileResult>;
 
 /**
@@ -235,7 +235,7 @@ export function compileAsync(
  */
 export function compileString(
   source: string,
-  options?: StringOptions<'sync'>
+  options?: StringOptions<'sync'>,
 ): CompileResult;
 
 /**
@@ -270,7 +270,7 @@ export function compileString(
  */
 export function compileStringAsync(
   source: string,
-  options?: StringOptions<'async'>
+  options?: StringOptions<'async'>,
 ): Promise<CompileResult>;
 
 /**

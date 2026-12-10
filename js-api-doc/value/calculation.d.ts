@@ -40,7 +40,7 @@ export class SassCalculation extends Value {
    * arguments.
    */
   static min(
-    arguments: CalculationValue[] | List<CalculationValue>
+    arguments: CalculationValue[] | List<CalculationValue>,
   ): SassCalculation;
 
   /**
@@ -51,7 +51,7 @@ export class SassCalculation extends Value {
    * arguments.
    */
   static max(
-    arguments: CalculationValue[] | List<CalculationValue>
+    arguments: CalculationValue[] | List<CalculationValue>,
   ): SassCalculation;
 
   /**
@@ -68,7 +68,7 @@ export class SassCalculation extends Value {
   static clamp(
     min: CalculationValue,
     value?: CalculationValue,
-    max?: CalculationValue
+    max?: CalculationValue,
   ): SassCalculation;
 
   /** Returns the calculation's `name` field. */
@@ -97,7 +97,7 @@ export class CalculationOperation implements ValueObject {
   constructor(
     operator: CalculationOperator,
     left: CalculationValue,
-    right: CalculationValue
+    right: CalculationValue,
   );
 
   /** Returns the operation's `operator` field. */

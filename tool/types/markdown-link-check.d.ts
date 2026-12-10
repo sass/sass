@@ -17,7 +17,7 @@ declare module 'markdown-link-check' {
   function linkCheck(
     markdown: string,
     options: linkCheck.Options,
-    callback: (error: unknown, results: linkCheck.Result[]) => void
+    callback: (error: unknown, results: linkCheck.Result[]) => void,
   ): void;
 
   export = linkCheck;

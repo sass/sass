@@ -35,7 +35,7 @@ export class SassList extends Value {
     options?: {
       separator?: ListSeparator;
       brackets?: boolean;
-    }
+    },
   );
 
   /**
