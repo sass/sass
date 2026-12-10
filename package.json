@@ -6,7 +6,7 @@
     "https://npmjs.org/package/sass"
   ],
   "engines": {
-    "node": ">=14.0.0"
+    "node": ">=26.0.0"
   },
   "scripts": {
     "link-check": "npx ts-node test/link-check.ts",
