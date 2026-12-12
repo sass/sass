@@ -19,33 +19,39 @@
 call-string:
   description: Passing a string directly to meta.call().
   dart-sass:
-    status: active
+    status: obsolete
     deprecated: 0.0.0
+    obsolete: 2.0.0
 
 elseif:
   description: "@elseif."
   dart-sass:
-    status: active
+    status: obsolete
     deprecated: 1.3.2
+    obsolete: 2.0.0
 
 moz-document:
   description: "@-moz-document."
   dart-sass:
-    status: active
+    status: obsolete
     deprecated: 1.7.2
+    obsolete: 2.0.0
 
 relative-canonical:
   description: Imports using relative canonical URLs.
   dart-sass:
-    status: active
+    status: obsolete
     deprecated: 1.14.2
+    obsolete: 2.0.0
 
 new-global:
   description: Declaring new variables with !global.
   dart-sass:
-    status: active
+    status: obsolete
     deprecated: 1.17.2
+    obsolete: 2.0.0
 
+# Obsolete in 3.0.0
 color-module-compat:
   description: Using color module functions in place of plain CSS functions.
   dart-sass:
@@ -55,50 +61,58 @@ color-module-compat:
 slash-div:
   description: / operator for division.
   dart-sass:
-    status: active
+    status: obsolete
     deprecated: 1.33.0
+    obsolete: 2.0.0
 
 bogus-combinators:
   description: Leading, trailing, and repeated combinators.
   dart-sass:
-    status: active
+    status: obsolete
     deprecated: 1.54.0
+    obsolete: 2.0.0
 
 strict-unary:
   description: Ambiguous + and - operators.
   dart-sass:
-    status: active
+    status: obsolete
     deprecated: 1.55.0
+    obsolete: 2.0.0
 
 function-units:
   description: Passing invalid units to built-in functions.
   dart-sass:
-    status: active
+    status: obsolete
     deprecated: 1.56.0
+    obsolete: 2.0.0
 
 duplicate-var-flags:
   description: Using !default or !global multiple times for one variable.
   dart-sass:
-    status: active
+    status: obsolete
     deprecated: 1.62.0
+    obsolete: 2.0.0
 
 null-alpha:
   description: Passing null as alpha in the $PLATFORM API.
   dart-sass:
-    status: active
+    status: obsolete
     deprecated: 1.62.3
+    obsolete: 2.0.0
 
 abs-percent:
   description: Passing percentages to the Sass abs() function.
   dart-sass:
-    status: active
+    status: obsolete
     deprecated: 1.65.0
+    obsolete: 2.0.0
 
 fs-importer-cwd:
   description: Using the current working directory as an implicit load path.
   dart-sass:
-    status: active
+    status: obsolete
     deprecated: 1.73.0
+    obsolete: 2.0.0
 
 css-function-mixin:
   description: Function and mixin names beginning with --.
@@ -117,33 +131,39 @@ mixed-decls:
 feature-exists:
   description: meta.feature-exists
   dart-sass:
-    status: active
+    status: obsolete
     deprecated: 1.78.0
+    obsolete: 2.0.0
 
 color-4-api:
   description: Certain uses of built-in sass:color functions.
   dart-sass:
-    status: active
+    status: obsolete
     deprecated: 1.79.0
+    obsolete: 2.0.0
 
 color-functions:
   description: Using global color functions instead of sass:color.
   dart-sass:
-    status: active
+    status: obsolete
     deprecated: 1.79.0
+    obsolete: 2.0.0
 
 legacy-js-api:
   description: Legacy JS API.
   dart-sass:
-    status: active
+    status: obsolete
     deprecated: 1.79.0
+    obsolete: 2.0.0
 
+# Obsolete in 3.0.0
 import:
   description: "@import rules."
   dart-sass:
     status: active
     deprecated: 1.80.0
 
+# Obsolete in 3.0.0
 global-builtin:
   description: "Global built-in functions that are available in sass: modules."
   dart-sass:
@@ -160,32 +180,44 @@ type-function:
 compile-string-relative-url:
   description: 'Passing a relative url to compileString().'
   dart-sass:
-    status: active
+    status: obsolete
     deprecated: 1.88.0
+    obsolete: 2.0.0
 
 misplaced-rest:
   description: 'A rest parameter before a positional or named parameter.'
   dart-sass:
-    status: active
+    status: obsolete
     deprecated: 1.91.0
+    obsolete: 2.0.0
 
 with-private:
   description: Configuring private variables in @use, @forward, or load-css().
   dart-sass:
-    status: active
+    status: obsolete
     deprecated: 1.92.0
+    obsolete: 2.0.0
 
+# Obsolete in 3.0.0
 if-function:
   description: The Sass if($condition, $if-true, $if-false) function.
   dart-sass:
     status: active
     deprecated: 1.95.0
 
+# Obsolete in 3.0.0
+list-slash:
+  description: 'The list.slash() function.'
+  dart-sass:
+    status: active
+    deprecated: 2.0.0
+
 function-name:
   description: Uppercase reserved function names.
   dart-sass:
-    status: active
+    status: obsolete
     deprecated: 1.98.0
+    obsolete: 2.0.0
 
 adjacent-compounds:
   description: Adjacent compound selectors like `[class]a`.
