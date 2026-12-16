@@ -18,6 +18,7 @@
   * [`lch()`](#lch)
   * [`oklab()`](#oklab)
   * [`oklch()`](#oklch)
+  * [`random()`](#random)
   * [`rgb()` and `rgba()`](#rgb-and-rgba)
 
 ## Definitions
@@ -384,6 +385,18 @@ plain CSS function named "hsl" that function is named "hsla" instead.
 
   * Return an `oklch` color with the given `lightness`, `chroma`, and `hue`
     channels, and `alpha` value.
+
+### `random()`
+
+* ```
+  random($args...)
+  ```
+
+  * If `$args` has zero or one positional arguments, or if it has any named
+    arguments, return the result of calling `math.random($args...)`.
+
+  * Return a plain CSS function string with the name `"random"` and the
+    arguments `$args`.
 
 ### `rgb()` and `rgba()`
 
