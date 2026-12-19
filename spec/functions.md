@@ -238,14 +238,14 @@ plain CSS function named "hsl" that function is named "hsla" instead.
 
   * If `$alpha` is not a number, throw an error.
 
+  * If `$saturation` or `$lightness` are unitless numbers, throw an error.
+
   * Let `alpha` be the result of [percent-converting] `alpha` with a max of 1,
     and then clamping the value between 0 and 1, inclusive.
 
   * Let `hue`, `saturation`, and `lightness` be the three elements returned
     by [normalizing] `($hue, $saturation, $lightness)` in the
     [known color space] named `hsl`.
-
-  > Conversion to rgb has been removed.
 
   * Return an `hsl` color with the given `hue`, `saturation`, and `lightness`
     channels, and `alpha` value.
