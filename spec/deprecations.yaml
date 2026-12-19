@@ -222,8 +222,9 @@ function-name:
 adjacent-compounds:
   description: Adjacent compound selectors like `[class]a`.
   dart-sass:
-    status: active
+    status: obsolete
     deprecated: 1.100.0
+    obsolete: 2.3.0
 
 # Obsolete in 3.0.0
 deprecation-version:
